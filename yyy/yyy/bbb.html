@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reebok  Женские кроссовки</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="bbnn.css">
+    <link rel="icon" href="qq.avif">
+</head>
+<body>
+
+    <div class="header">
+        <a href="#" class="logo">REEBOK</a>
+        <div class="search-box">
+            <input type="text" id="searchInput" placeholder="Поиск кроссовок...">
+            <button class="search-btn" id="searchBtn">
+                <i class="fas fa-search"></i>
+            </button>
+        </div>
+        <button class="cart-btn" id="openCartBtn">
+            <i class="fas fa-shopping-bag"></i> Корзина
+            <span class="cart-count" id="cartCount">0</span>
+        </button>
+    </div>
+
+
+    <div class="big-photos">
+        <img src="k.webp" alt="Кроссовки 1">
+        <img src="k2.webp" alt="Кроссовки 2">
+        <img src="k3.webp" alt="Кроссовки 3">
+        <img src="k4.webp" alt="Кроссовки 4">
+    </div>
+
+    
+    <h2 class="products-title">ЖЕНСКИЕ КРОССОВКИ</h2>
+    
+    <div class="products-grid" id="productsGrid">
+   
+    </div>
+
+    <div class="action-buttons">
+        <button class="action-btn" id="viewCartBtn">Посмотреть корзину</button>
+        <button class="action-btn" id="moreBtn">еще това</button>
+    </div>
+
+   
+    <div class="cart-modal" id="cartModal">
+        <div class="cart-content">
+            <div class="cart-header">
+                <h2>Ваша корзина</h2>
+                <button class="close-btn" id="closeCartBtn">×</button>
+            </div>
+            
+            <div class="cart-items" id="cartItems">
+              
+                <div style="padding: 40px; text-align: center; color: #777;">
+                    <i class="fas fa-shopping-bag" style="font-size: 48px; margin-bottom: 20px; color: #ddd;"></i>
+                    <p>Корзина пуста. Добавьте товары!</p>
+                </div>
+            </div>
+            
+            <div class="cart-total">
+                <span>Итого:</span>
+                <span>$<span id="totalPrice">0</span></span>
+            </div>
+            
+           
+            <div class="payment-section" id="paymentSection">
+                <h3 class="payment-title">Выберите способ оплаты</h3>
+                
+                <div class="payment-options">
+                    <div class="payment-card" onclick="selectPayment('kaspi')">
+                        <div class="payment-icon"></div>
+                        <div>Kaspi</div>
+                    </div>
+                    
+                    <div class="payment-card" onclick="selectPayment('halyk')">
+                        <div class="payment-icon"></div>
+                        <div>Halyk</div>
+                    </div>
+                    
+                    <div class="payment-card" onclick="selectPayment('cash')">
+                        <div class="payment-icon"></div>
+                        <div>Наличные</div>
+                    </div>
+                </div>
+                
+                <button class="pay-btn" onclick="startPaymentCycle()" id="payBtn">
+                    <i class="fas fa-lock"></i> Начать оплату $<span id="payAmount">0</span>
+                </button>
+            </div>
+            
+          
+            <div class="success-section" id="successSection">
+                <div class="success-icon">ТАУАР ТОЛЕНДЫ</div>
+               
+                
+                <div class="order-count" id="orderCount">1</div>
+                <p style="font-size: 18px; margin-bottom: 10px;">
+                    <strong>Заказ #<span id="orderNumber">1</span></strong>
+                </p>
+              
+                
+                <div style="background: #fff; padding: 15px; border-radius: 10px; margin: 20px 0;">
+                    <p style="font-size: 20px; color: green; font-weight: bold;">
+                        $<span id="paidAmount">0</span> успешно оплачено
+                    </p>
+                    <p style="color: #777;">
+                        Способ: <span id="paymentMethod">Kaspi</span>
+                    </p>
+                </div>
+                
+                <button class="buy-more-btn" onclick="continueShoppingCycle()">
+                    <i class="fas fa-shopping-cart"></i> Купить еще
+                </button>
+                
+                <button class="action-btn" onclick="closeCart()" style="background: #666; margin-top: 10px;">
+                    Закрыть корзину
+                </button>
+            </div>
+        </div>
+    </div>
+
+
+  
+    <div class="footer">
+        <p> 2025 Reebok. КУКЫКТАРДЫН БАРЛЫГЫ КОРГАЛГАН</p>
+        <li><a href="index.html">REEBOK</a></li>
+    </div>
+
+    <script src="bnnn.js"></script>
+</body>
+</html>
